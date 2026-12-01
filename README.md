@@ -5,6 +5,8 @@ This repo contains all of my [Advent of Code](https://adventofcode.com/) solutio
 ## Current status
 
 ```
+[2026]  2*
+[2025] 16*
 [2024] 50*
 [2023] 44*
 [2022] 50*
@@ -16,5 +18,5 @@ This repo contains all of my [Advent of Code](https://adventofcode.com/) solutio
 [2016] 50*
 [2015] 27*
 
-Total stars: 420*
+Total stars: 438*
 ```
