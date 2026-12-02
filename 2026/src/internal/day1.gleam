@@ -30,12 +30,8 @@ pub fn solve(input) -> Result(Nil, String) {
     |> list.take(3)
   let least_common = sorted_ids |> list.take(3)
 
-  io.println("Part 1: " <> int.to_string(most_common |> product))
-  io.println("Part 2: " <> int.to_string(least_common |> product))
+  io.println("Part 1: " <> int.to_string(most_common |> int.product))
+  io.println("Part 2: " <> int.to_string(least_common |> int.product))
 
   Ok(Nil)
-}
-
-fn product(ints: List(Int)) -> Int {
-  list.fold(ints, 1, fn(a, b) { a * b })
 }
