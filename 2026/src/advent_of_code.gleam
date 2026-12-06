@@ -5,6 +5,7 @@ import gleam/result
 import gleave
 import internal/day1
 import internal/day2
+import internal/day3
 import simplifile
 
 pub fn main() -> Nil {
@@ -32,6 +33,7 @@ fn run() -> Result(Nil, String) {
       case day {
         1 -> day1.solve(input)
         2 -> day2.solve(input)
+        3 -> day3.solve(input)
         _ -> Error("Day doesn't exist")
       }
     }
